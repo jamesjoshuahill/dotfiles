@@ -16,7 +16,7 @@ brew 'bash'
 brew 'ctop'
 brew 'dockutil'
 tap 'entireio/tap'
-cask 'entireio/tap/entire'
+cask 'entireio/tap/entire', trusted: true
 brew 'glab'
 brew 'hugo'
 brew 'htop'
@@ -28,4 +28,4 @@ brew 'watch'
 brew 'yq'
 # fonts
 tap 'epk/epk'
-cask 'epk/epk/font-sf-mono-nerd-font'
+cask 'epk/epk/font-sf-mono-nerd-font', trusted: true
