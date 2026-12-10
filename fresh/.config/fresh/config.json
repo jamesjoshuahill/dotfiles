@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "theme": "builtin://dracula",
+  "active_keybinding_map": "macos-gui",
+  "editor": {
+    "whitespace_spaces_trailing": true,
+    "nerd_font_icons": true,
+    "trim_trailing_whitespace_on_save": true,
+    "ensure_final_newline_on_save": true
+  },
+  "file_browser": {
+    "show_hidden": true
+  },
+  "file_explorer": {
+    "show_hidden": true
+  }
+}
