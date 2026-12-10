@@ -22,6 +22,8 @@ brew 'htop'
 brew 'jq'
 brew 'mole'
 brew 'shellcheck'
+tap 'threedotslabs/tap'
+brew 'threedotslabs/tap/tdl', trusted: true
 brew 'vale'
 brew 'watch'
 brew 'yq'
