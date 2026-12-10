@@ -9,7 +9,6 @@ cask 'rectangle'
 cask 'rex-app'
 cask 'signal'
 cask 'via'
-cask 'warp'
 cask 'zoom'
 # command line
 brew 'bash'
