@@ -37,6 +37,7 @@
 	ui = auto
 [core]
 	pager = delta
+	editor = micro
 [branch]
 	sort = -committerdate
 [commit]
