@@ -155,6 +155,25 @@ This assumes a clean install of MacOS Sonoma.
 
   - [ ] Tick: Settings > Launch on login
 
+- Rex
+
+  - [ ] Open app to start Onboarding
+    - [ ] Select Appearance: Auto, Interface style: Classic
+    - [ ] Select Toolbar layout: Above
+    - [ ] Select Theme: Default
+    - [ ] Install skill for all agents
+    - [ ] Grant permissions
+    - [ ] Skip prompt to migrate config
+  - [ ] Open Settings > Themes
+    - [ ] Import a Ghostty or iTerm2 theme file
+    - [ ] Select Dracula custom (Ghostty)
+  - [ ] Open Settings > Terminal
+    - [ ] Choose Terminal font: SF Mono Nerd Font
+    - [ ] Select Font size: 18pt
+    - [ ] Select Line Height: 20%
+    - [ ] Enable Scrolling > Smooth scrolling
+    - [ ] Enable Selection > Copy on selection
+
 - Safari
 
   - [ ] Autofill > Untick all
