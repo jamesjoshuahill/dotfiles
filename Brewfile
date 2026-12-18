@@ -1,6 +1,8 @@
 cask_args adopt: true
 # apps
 cask '1password'
+tap 'threedotslabs/tap'
+cask 'threedotslabs/tap/bento', trusted: true
 cask 'dropbox'
 cask 'flycut'
 cask 'hey-desktop'
