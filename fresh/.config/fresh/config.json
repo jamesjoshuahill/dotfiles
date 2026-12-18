@@ -13,5 +13,12 @@
   },
   "file_explorer": {
     "show_hidden": true
+  },
+  "plugins": {
+    "welcome_screen": {
+      "settings": {
+        "show_on_startup": false
+      }
+    }
   }
 }
