@@ -28,6 +28,7 @@ tap 'threedotslabs/tap'
 brew 'threedotslabs/tap/tdl', trusted: true
 brew 'vale'
 brew 'watch'
+brew 'witr'
 brew 'yq'
 # fonts
 tap 'epk/epk'
