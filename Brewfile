@@ -9,7 +9,6 @@ cask 'hey-desktop'
 cask 'logi-options+'
 cask 'rectangle'
 cask 'signal'
-cask 'via'
 cask 'zoom'
 # command line
 brew 'bash'
