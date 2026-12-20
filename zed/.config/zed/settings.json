@@ -7,7 +7,17 @@
 // custom settings, run `zed: open default settings` from the
 // command palette
 {
-  "ui_font_size": 16,
+  "project_panel": {
+    "hide_gitignore": false,
+    "dock": "right"
+  },
+  "autosave": "on_focus_change",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "ui_font_size": 16.0,
   "buffer_font_family": "SFMono Nerd Font",
   "buffer_font_size": 18,
   "theme": {
