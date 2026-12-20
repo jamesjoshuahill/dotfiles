@@ -37,13 +37,11 @@
 	ui = auto
 [core]
 	pager = delta
-	editor = micro
 [branch]
 	sort = -committerdate
 [commit]
 	gpgsign = true
 	template = ~/.config/git/commit-template
-	verbose = true
 [delta]
 	navigate = true
 	syntax-theme = Dracula
