@@ -6,17 +6,6 @@
     "defaultMode": "acceptEdits"
   },
   "hooks": {
-    "UserPromptSubmit": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "~/.claude/hooks/reminder/reminder.fish"
-          }
-        ]
-      }
-    ],
     "SessionStart": [
       {
         "hooks": [
