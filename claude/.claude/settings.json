@@ -2,6 +2,9 @@
   "env": {
     "DISABLE_AUTOUPDATER": "1"
   },
+  "permissions": {
+    "defaultMode": "acceptEdits"
+  },
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -26,8 +29,12 @@
       }
     ]
   },
+  "worktree": {
+    "baseRef": "fresh"
+  },
   "enabledPlugins": {
     "gopls-lsp@claude-plugins-official": true
   },
-  "alwaysThinkingEnabled": true
+  "alwaysThinkingEnabled": true,
+  "editorMode": "normal"
 }
