@@ -1,2 +1,2 @@
 cask 'claude'
-cask 'claude-code'
+cask 'claude-code@latest'
