@@ -21,6 +21,8 @@ brew 'hugo'
 brew 'htop'
 brew 'jq'
 brew 'mole'
+brew 'node'
+brew 'python'
 brew 'shellcheck'
 tap 'threedotslabs/tap'
 brew 'threedotslabs/tap/tdl', trusted: true
